@@ -12,6 +12,7 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 | CLF-C02 | [AWS Certified Cloud Practitioner](https://www.savemycert.com/certifications/aws-cloud-practitioner/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [clf-c02-study-guide](https://github.com/savemycert/clf-c02-study-guide) |
 | DEA-C01 | [AWS Certified Data Engineer – Associate](https://www.savemycert.com/certifications/aws-data-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [dea-c01-study-guide](https://github.com/savemycert/dea-c01-study-guide) |
 | DVA-C02 | [AWS Certified Developer – Associate](https://www.savemycert.com/certifications/aws-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [dva-c02-study-guide](https://github.com/savemycert/dva-c02-study-guide) |
+| MLA-C02 | [AWS Certified Machine Learning Engineer - Associate](https://www.savemycert.com/certifications/aws-machine-learning-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [mla-c02-study-guide](https://github.com/savemycert/mla-c02-study-guide) |
 | SAA-C03 | [AWS Certified Solutions Architect – Associate](https://www.savemycert.com/certifications/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [saa-c03-study-guide](https://github.com/savemycert/saa-c03-study-guide) |
 | SCS-C03 | [AWS Certified Security – Specialty](https://www.savemycert.com/certifications/aws-security-specialty/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Specialty | [scs-c03-study-guide](https://github.com/savemycert/scs-c03-study-guide) |
 | SOA-C03 | [AWS Certified CloudOps Engineer – Associate](https://www.savemycert.com/certifications/aws-cloudops-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [soa-c03-study-guide](https://github.com/savemycert/soa-c03-study-guide) |
@@ -20,9 +21,13 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 
 | Exam | Certification | Level | Study guide |
 |---|---|---|---|
+| AB-900 | [Microsoft 365 Certified: Copilot and Agent Administration Fundamentals](https://www.savemycert.com/certifications/copilot-and-agent-administration-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [ab-900-study-guide](https://github.com/savemycert/ab-900-study-guide) |
+| AI-103 | [Microsoft Certified: Azure AI Apps and Agents Developer Associate](https://www.savemycert.com/certifications/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [ai-103-study-guide](https://github.com/savemycert/ai-103-study-guide) |
+| AI-901 | [Microsoft Certified: Azure AI Fundamentals](https://www.savemycert.com/certifications/azure-ai-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [ai-901-study-guide](https://github.com/savemycert/ai-901-study-guide) |
 | AZ-104 | [Microsoft Certified: Azure Administrator Associate](https://www.savemycert.com/certifications/azure-administrator-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [az-104-study-guide](https://github.com/savemycert/az-104-study-guide) |
 | AZ-900 | [Microsoft Certified: Azure Fundamentals](https://www.savemycert.com/certifications/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [az-900-study-guide](https://github.com/savemycert/az-900-study-guide) |
 | DP-700 | [Microsoft Certified: Fabric Data Engineer Associate](https://www.savemycert.com/certifications/fabric-data-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [dp-700-study-guide](https://github.com/savemycert/dp-700-study-guide) |
+| SC-500 | [Microsoft Certified: Cloud and AI Security Engineer Associate](https://www.savemycert.com/certifications/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [sc-500-study-guide](https://github.com/savemycert/sc-500-study-guide) |
 
 ## Google Cloud
 
@@ -30,6 +35,20 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 |---|---|---|---|
 | ACE | [Google Cloud Associate Cloud Engineer](https://www.savemycert.com/certifications/gcp-associate-cloud-engineer/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [gcp-associate-cloud-engineer-study-guide](https://github.com/savemycert/gcp-associate-cloud-engineer-study-guide) |
 | GenAI Leader | [Google Cloud Generative AI Leader](https://www.savemycert.com/certifications/gcp-generative-ai-leader/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [gcp-generative-ai-leader-study-guide](https://github.com/savemycert/gcp-generative-ai-leader-study-guide) |
+
+## CompTIA
+
+| Exam | Certification | Level | Study guide |
+|---|---|---|---|
+| FC0-U71 | [CompTIA Tech+](https://www.savemycert.com/certifications/comptia-tech-plus/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [fc0-u71-study-guide](https://github.com/savemycert/fc0-u71-study-guide) |
+| SY0-801 | [CompTIA Security+](https://www.savemycert.com/certifications/comptia-security-plus/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [sy0-801-study-guide](https://github.com/savemycert/sy0-801-study-guide) |
+
+## Databricks
+
+| Exam | Certification | Level | Study guide |
+|---|---|---|---|
+| Databricks DEA | [Databricks Certified Data Engineer Associate](https://www.savemycert.com/certifications/databricks-data-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [databricks-dea-study-guide](https://github.com/savemycert/databricks-dea-study-guide) |
+| Databricks GenAI | [Databricks Certified Generative AI Engineer Associate](https://www.savemycert.com/certifications/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [databricks-genai-study-guide](https://github.com/savemycert/databricks-genai-study-guide) |
 
 ## HashiCorp
 
@@ -42,6 +61,32 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 | Exam | Certification | Level | Study guide |
 |---|---|---|---|
 | CC | [ISC2 Certified in Cybersecurity (CC)](https://www.savemycert.com/certifications/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [isc2-cc-study-guide](https://github.com/savemycert/isc2-cc-study-guide) |
+| CCSP | [ISC2 Certified Cloud Security Professional (CCSP)](https://www.savemycert.com/certifications/isc2-certified-cloud-security-professional/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Professional | [ccsp-study-guide](https://github.com/savemycert/ccsp-study-guide) |
+
+## ISTQB
+
+| Exam | Certification | Level | Study guide |
+|---|---|---|---|
+| CTFL | [ISTQB Certified Tester Foundation Level (CTFL)](https://www.savemycert.com/certifications/istqb-certified-tester-foundation-level/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [ctfl-study-guide](https://github.com/savemycert/ctfl-study-guide) |
+
+## Microsoft
+
+| Exam | Certification | Level | Study guide |
+|---|---|---|---|
+| GH-200 | [GitHub Actions](https://www.savemycert.com/certifications/github-actions/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [gh-200-study-guide](https://github.com/savemycert/gh-200-study-guide) |
+| GH-900 | [GitHub Foundations](https://www.savemycert.com/certifications/github-foundations/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [gh-900-study-guide](https://github.com/savemycert/gh-900-study-guide) |
+
+## Oracle University
+
+| Exam | Certification | Level | Study guide |
+|---|---|---|---|
+| 1Z0-831 | [Oracle Certified Professional: Java SE 25 Developer](https://www.savemycert.com/certifications/oracle-java-se-developer/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Professional | [1z0-831-study-guide](https://github.com/savemycert/1z0-831-study-guide) |
+
+## Project Management Institute
+
+| Exam | Certification | Level | Study guide |
+|---|---|---|---|
+| PMP | [Project Management Professional (PMP)](https://www.savemycert.com/certifications/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Professional | [pmp-study-guide](https://github.com/savemycert/pmp-study-guide) |
 
 ## The Linux Foundation
 
