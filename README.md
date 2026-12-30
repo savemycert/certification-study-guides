@@ -48,6 +48,16 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 | GenAI Leader | [Google Cloud Generative AI Leader](https://www.savemycert.com/certifications/gcp-generative-ai-leader/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [gcp-generative-ai-leader-study-guide](https://github.com/savemycert/gcp-generative-ai-leader-study-guide) |
 | PSOE | [Google Cloud Professional Security Operations Engineer](https://www.savemycert.com/certifications/gcp-professional-security-operations-engineer/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Professional | [psoe-study-guide](https://github.com/savemycert/psoe-study-guide) |
 
+## Anthropic
+
+| Exam | Certification | Level | Study guide |
+|---|---|---|---|
+| CCAO-F | [Claude Certified Associate – Foundations](https://www.savemycert.com/certifications/claude-certified-associate-foundations/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Foundational | [ccao-f-study-guide](https://github.com/savemycert/ccao-f-study-guide) |
+| CCAR-F | [Claude Certified Architect – Foundations](https://www.savemycert.com/certifications/claude-certified-architect-foundations/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [ccar-f-study-guide](https://github.com/savemycert/ccar-f-study-guide) |
+| CCAR-P | [Claude Certified Architect – Professional](https://www.savemycert.com/certifications/claude-certified-architect-professional/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Professional | [ccar-p-study-guide](https://github.com/savemycert/ccar-p-study-guide) |
+| CCDV-F | [Claude Certified Developer – Foundations](https://www.savemycert.com/certifications/claude-certified-developer-foundations/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Associate | [ccdv-f-study-guide](https://github.com/savemycert/ccdv-f-study-guide) |
+| CCDV-P | [Claude Certified Developer – Professional](https://www.savemycert.com/certifications/claude-certified-developer-professional/?utm_source=github&utm_medium=readme&utm_campaign=certification-study-guides) | Professional | [ccdv-p-study-guide](https://github.com/savemycert/ccdv-p-study-guide) |
+
 ## Cisco
 
 | Exam | Certification | Level | Study guide |
